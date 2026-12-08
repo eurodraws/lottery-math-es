@@ -1,0 +1,15 @@
+{
+  "name": "lottery-math-es",
+  "version": "1.0.0",
+  "description": "Probabilidades exactas y cálculo del impuesto de Hacienda (gravamen especial del 20 %) para las loterías de España: Euromillones, Eurojackpot, La Primitiva, Bonoloto y EuroDreams.",
+  "type": "module",
+  "main": "src/index.mjs",
+  "exports": "./src/index.mjs",
+  "scripts": { "test": "node --test" },
+  "keywords": ["loteria", "euromillones", "primitiva", "bonoloto", "eurojackpot", "eurodreams", "probabilidades", "hacienda", "selae"],
+  "homepage": "https://eurodraws.com",
+  "repository": { "type": "git", "url": "https://github.com/eurodraws/lottery-math-es.git" },
+  "author": "Eurodraws <contacto@eurodraws.com> (https://eurodraws.com)",
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}
